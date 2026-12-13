@@ -400,7 +400,7 @@
 {1} - Placeholder для файла OEM INF</comment>
   </data>
   <data name="Message_ForceDelete_Multiple_Packages" xml:space="preserve">
-    <value>Форсировано удалить пакетов из хранилища драйверов: {0}.</value>
+    <value>Принудительное удаление пакетов из хранилища драйверов: {0}.</value>
     <comment>{0} - Placeholder для количества пакетов</comment>
   </data>
   <data name="Message_Delete_Success" xml:space="preserve">
