@@ -621,4 +621,52 @@ Pokračovať vo výbere ovládačov?</value>
   <data name="Theme_Dark" xml:space="preserve">
     <value>Tmavý</value>
   </data>
+  <data name="Menu_File_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Odstrániť od&amp;pojené zariadenia...</value>
+  </data>
+  <data name="GhostDevices_Title" xml:space="preserve">
+    <value>Odstránenie odpojených zariadení</value>
+  </data>
+  <data name="GhostDevices_Description" xml:space="preserve">
+    <value>Tieto zariadenia sú nainštalované, ale nie sú pripojené. Odstránením zariadenia sa vymaže jeho záznam. Ak zariadenie znova pripojíte, systém Windows ho opäť nainštaluje. Zariadenia vytvorené softvérom (ROOT, SWD, HTREE atď.) nie sú predvolene vybraté, pretože niektoré z nich sú potrebné, aj keď sú skryté.</value>
+  </data>
+  <data name="GhostDevices_Column_Name" xml:space="preserve">
+    <value>Zariadenie</value>
+  </data>
+  <data name="GhostDevices_Column_Class" xml:space="preserve">
+    <value>Trieda</value>
+  </data>
+  <data name="GhostDevices_Column_InstanceId" xml:space="preserve">
+    <value>ID inštancie</value>
+  </data>
+  <data name="GhostDevices_Column_LastUsed" xml:space="preserve">
+    <value>Posledné použitie</value>
+  </data>
+  <data name="GhostDevices_HideRecent" xml:space="preserve">
+    <value>&amp;Skryť nedávno použité zariadenia (počet dní):</value>
+  </data>
+  <data name="GhostDevices_AllHidden" xml:space="preserve">
+    <value>Všetky odpojené zariadenia sa nedávno používali. Ak ich chcete zobraziť, vypnite filter vyššie.</value>
+  </data>
+  <data name="GhostDevices_Remove" xml:space="preserve">
+    <value>&amp;Odstrániť</value>
+  </data>
+  <data name="Status_Scanning_Ghost_Devices" xml:space="preserve">
+    <value>Vyhľadávajú sa odpojené zariadenia...</value>
+  </data>
+  <data name="Status_Removing_Ghost_Devices" xml:space="preserve">
+    <value>Odstraňujú sa odpojené zariadenia...</value>
+  </data>
+  <data name="Message_No_Ghost_Devices" xml:space="preserve">
+    <value>Nenašli sa žiadne odpojené zariadenia.</value>
+  </data>
+  <data name="Message_Confirm_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Chcete odstrániť vybraté odpojené zariadenia ({0})? Túto akciu nemožno vrátiť späť.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Success" xml:space="preserve">
+    <value>Počet odstránených odpojených zariadení: {0}.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Error" xml:space="preserve">
+    <value>Počet zariadení, ktoré sa nepodarilo odstrániť: {0} z {1}.</value>
+  </data>
 </root>

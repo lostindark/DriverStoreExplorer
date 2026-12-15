@@ -621,4 +621,52 @@ Credits:
   <data name="Theme_Dark" xml:space="preserve">
     <value>Σκοτεινό</value>
   </data>
+  <data name="Menu_File_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Κατάργηση μη &amp;συνδεδεμένων συσκευών...</value>
+  </data>
+  <data name="GhostDevices_Title" xml:space="preserve">
+    <value>Κατάργηση μη συνδεδεμένων συσκευών</value>
+  </data>
+  <data name="GhostDevices_Description" xml:space="preserve">
+    <value>Αυτές οι συσκευές είναι εγκατεστημένες αλλά δεν είναι συνδεδεμένες. Η κατάργηση μιας συσκευής διαγράφει την καταχώρισή της. Τα Windows θα την εγκαταστήσουν ξανά αν επανασυνδεθεί. Οι συσκευές που δημιουργούνται από λογισμικό (ROOT, SWD, HTREE κ.λπ.) δεν επιλέγονται από προεπιλογή, επειδή ορισμένες είναι απαραίτητες ακόμη και όταν είναι κρυφές.</value>
+  </data>
+  <data name="GhostDevices_Column_Name" xml:space="preserve">
+    <value>Συσκευή</value>
+  </data>
+  <data name="GhostDevices_Column_Class" xml:space="preserve">
+    <value>Κλάση</value>
+  </data>
+  <data name="GhostDevices_Column_InstanceId" xml:space="preserve">
+    <value>Αναγνωριστικό παρουσίας</value>
+  </data>
+  <data name="GhostDevices_Column_LastUsed" xml:space="preserve">
+    <value>Τελευταία χρήση</value>
+  </data>
+  <data name="GhostDevices_HideRecent" xml:space="preserve">
+    <value>&amp;Απόκρυψη συσκευών με πρόσφατη χρήση (ημέρες):</value>
+  </data>
+  <data name="GhostDevices_AllHidden" xml:space="preserve">
+    <value>Όλες οι μη συνδεδεμένες συσκευές χρησιμοποιήθηκαν πρόσφατα. Απενεργοποιήστε το παραπάνω φίλτρο για να τις δείτε.</value>
+  </data>
+  <data name="GhostDevices_Remove" xml:space="preserve">
+    <value>&amp;Κατάργηση</value>
+  </data>
+  <data name="Status_Scanning_Ghost_Devices" xml:space="preserve">
+    <value>Αναζήτηση μη συνδεδεμένων συσκευών...</value>
+  </data>
+  <data name="Status_Removing_Ghost_Devices" xml:space="preserve">
+    <value>Κατάργηση μη συνδεδεμένων συσκευών...</value>
+  </data>
+  <data name="Message_No_Ghost_Devices" xml:space="preserve">
+    <value>Δεν βρέθηκαν μη συνδεδεμένες συσκευές.</value>
+  </data>
+  <data name="Message_Confirm_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Να καταργηθούν οι επιλεγμένες μη συνδεδεμένες συσκευές ({0}); Δεν είναι δυνατή η αναίρεση αυτής της ενέργειας.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Success" xml:space="preserve">
+    <value>Μη συνδεδεμένες συσκευές που καταργήθηκαν: {0}.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Error" xml:space="preserve">
+    <value>Αποτυχίες κατάργησης μη συνδεδεμένων συσκευών: {0} από {1}.</value>
+  </data>
 </root>

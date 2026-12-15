@@ -267,7 +267,7 @@
     <value>עברית</value>
   </data>
   <data name="Dialog_Export_Filters" xml:space="preserve">
-    <value>CSV Files | *.csv</value>
+    <value>קובצי CSV (*.csv)|*.csv</value>
   </data>
   <data name="Status_Adding_Package" xml:space="preserve">
     <value>בתהליך הוספת חבילה...</value>
@@ -594,5 +594,53 @@
   </data>
   <data name="Theme_Dark" xml:space="preserve">
     <value>כהה</value>
+  </data>
+  <data name="Menu_File_Remove_Ghost_Devices" xml:space="preserve">
+    <value>הסרת התקנים &amp;מנותקים...</value>
+  </data>
+  <data name="GhostDevices_Title" xml:space="preserve">
+    <value>הסרת התקנים מנותקים</value>
+  </data>
+  <data name="GhostDevices_Description" xml:space="preserve">
+    <value>התקנים אלה מותקנים אך אינם מחוברים. הסרת התקן מוחקת את הרשומה שלו. Windows יתקין אותו מחדש אם יחובר שוב. התקנים שנוצרו באמצעות תוכנה (ROOT, SWD, HTREE ועוד) אינם נבחרים כברירת מחדל כי חלקם נחוצים גם כשהם מוסתרים.</value>
+  </data>
+  <data name="GhostDevices_Column_Name" xml:space="preserve">
+    <value>התקן</value>
+  </data>
+  <data name="GhostDevices_Column_Class" xml:space="preserve">
+    <value>מחלקה</value>
+  </data>
+  <data name="GhostDevices_Column_InstanceId" xml:space="preserve">
+    <value>מזהה מופע</value>
+  </data>
+  <data name="GhostDevices_Column_LastUsed" xml:space="preserve">
+    <value>שימוש אחרון</value>
+  </data>
+  <data name="GhostDevices_HideRecent" xml:space="preserve">
+    <value>ה&amp;סתרת התקנים שהיו בשימוש לאחרונה (מספר ימים):</value>
+  </data>
+  <data name="GhostDevices_AllHidden" xml:space="preserve">
+    <value>כל ההתקנים המנותקים היו בשימוש לאחרונה. כדי להציג אותם, יש לבטל את המסנן שלמעלה.</value>
+  </data>
+  <data name="GhostDevices_Remove" xml:space="preserve">
+    <value>הס&amp;רה</value>
+  </data>
+  <data name="Status_Scanning_Ghost_Devices" xml:space="preserve">
+    <value>מתבצע חיפוש אחר התקנים מנותקים...</value>
+  </data>
+  <data name="Status_Removing_Ghost_Devices" xml:space="preserve">
+    <value>מתבצעת הסרה של התקנים מנותקים...</value>
+  </data>
+  <data name="Message_No_Ghost_Devices" xml:space="preserve">
+    <value>לא נמצאו התקנים מנותקים.</value>
+  </data>
+  <data name="Message_Confirm_Remove_Ghost_Devices" xml:space="preserve">
+    <value>להסיר את ההתקנים המנותקים שנבחרו ({0})? לא ניתן לבטל פעולה זו.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Success" xml:space="preserve">
+    <value>מספר ההתקנים המנותקים שהוסרו: {0}.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Error" xml:space="preserve">
+    <value>התקנים מנותקים שהסרתם נכשלה: {0} מתוך {1}.</value>
   </data>
 </root>

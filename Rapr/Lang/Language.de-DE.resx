@@ -354,7 +354,7 @@ Lizenz:
     <value>&amp;Driver Store auswählen</value>
   </data>
   <data name="DriverStore_Offline" xml:space="preserve">
-    <value>Offline Driver Store</value>
+    <value>Offline-Treiberspeicher</value>
   </data>
   <data name="ChooseDriverStore_Title" xml:space="preserve">
     <value>Driver Store auswählen</value>

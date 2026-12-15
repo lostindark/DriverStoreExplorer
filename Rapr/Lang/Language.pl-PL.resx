@@ -621,4 +621,52 @@ Czy kontynuować wybieranie sterowników?</value>
   <data name="Theme_Dark" xml:space="preserve">
     <value>Ciemny</value>
   </data>
+  <data name="Menu_File_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Usuń &amp;odłączone urządzenia...</value>
+  </data>
+  <data name="GhostDevices_Title" xml:space="preserve">
+    <value>Usuń odłączone urządzenia</value>
+  </data>
+  <data name="GhostDevices_Description" xml:space="preserve">
+    <value>Te urządzenia są zainstalowane, ale nie są podłączone. Usunięcie urządzenia powoduje skasowanie jego wpisu. Po ponownym podłączeniu urządzenia system Windows zainstaluje je ponownie. Urządzenia utworzone przez oprogramowanie (ROOT, SWD, HTREE itp.) nie są domyślnie zaznaczone, ponieważ niektóre z nich są potrzebne nawet wtedy, gdy są ukryte.</value>
+  </data>
+  <data name="GhostDevices_Column_Name" xml:space="preserve">
+    <value>Urządzenie</value>
+  </data>
+  <data name="GhostDevices_Column_Class" xml:space="preserve">
+    <value>Klasa</value>
+  </data>
+  <data name="GhostDevices_Column_InstanceId" xml:space="preserve">
+    <value>Identyfikator wystąpienia</value>
+  </data>
+  <data name="GhostDevices_Column_LastUsed" xml:space="preserve">
+    <value>Ostatnie użycie</value>
+  </data>
+  <data name="GhostDevices_HideRecent" xml:space="preserve">
+    <value>U&amp;kryj ostatnio używane urządzenia (liczba dni):</value>
+  </data>
+  <data name="GhostDevices_AllHidden" xml:space="preserve">
+    <value>Wszystkie odłączone urządzenia były ostatnio używane. Aby je wyświetlić, wyłącz powyższy filtr.</value>
+  </data>
+  <data name="GhostDevices_Remove" xml:space="preserve">
+    <value>&amp;Usuń</value>
+  </data>
+  <data name="Status_Scanning_Ghost_Devices" xml:space="preserve">
+    <value>Wyszukiwanie odłączonych urządzeń...</value>
+  </data>
+  <data name="Status_Removing_Ghost_Devices" xml:space="preserve">
+    <value>Usuwanie odłączonych urządzeń...</value>
+  </data>
+  <data name="Message_No_Ghost_Devices" xml:space="preserve">
+    <value>Nie znaleziono odłączonych urządzeń.</value>
+  </data>
+  <data name="Message_Confirm_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Czy usunąć zaznaczone odłączone urządzenia ({0})? Tej operacji nie można cofnąć.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Success" xml:space="preserve">
+    <value>Liczba usuniętych odłączonych urządzeń: {0}.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Error" xml:space="preserve">
+    <value>Liczba urządzeń, których nie udało się usunąć: {0} z {1}.</value>
+  </data>
 </root>

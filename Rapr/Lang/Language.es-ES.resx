@@ -621,4 +621,52 @@ Los controladores críticos de arranque no se seleccionan salvo que los incluya 
   <data name="Theme_Dark" xml:space="preserve">
     <value>Oscuro</value>
   </data>
+  <data name="Menu_File_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Quitar dispositivos &amp;fantasma...</value>
+  </data>
+  <data name="GhostDevices_Title" xml:space="preserve">
+    <value>Quitar dispositivos fantasma</value>
+  </data>
+  <data name="GhostDevices_Description" xml:space="preserve">
+    <value>Estos dispositivos están instalados pero no están conectados. Al quitar un dispositivo se elimina su entrada. Windows volverá a instalarlo si se conecta de nuevo. Los dispositivos creados por software (ROOT, SWD, HTREE, etc.) no se seleccionan de forma predeterminada porque algunos son necesarios incluso cuando están ocultos.</value>
+  </data>
+  <data name="GhostDevices_Column_Name" xml:space="preserve">
+    <value>Dispositivo</value>
+  </data>
+  <data name="GhostDevices_Column_Class" xml:space="preserve">
+    <value>Clase</value>
+  </data>
+  <data name="GhostDevices_Column_InstanceId" xml:space="preserve">
+    <value>Id. de instancia</value>
+  </data>
+  <data name="GhostDevices_Column_LastUsed" xml:space="preserve">
+    <value>Último uso</value>
+  </data>
+  <data name="GhostDevices_HideRecent" xml:space="preserve">
+    <value>&amp;Ocultar dispositivos usados recientemente (días):</value>
+  </data>
+  <data name="GhostDevices_AllHidden" xml:space="preserve">
+    <value>Todos los dispositivos fantasma se han usado recientemente. Desactive el filtro de arriba para verlos.</value>
+  </data>
+  <data name="GhostDevices_Remove" xml:space="preserve">
+    <value>&amp;Quitar</value>
+  </data>
+  <data name="Status_Scanning_Ghost_Devices" xml:space="preserve">
+    <value>Buscando dispositivos fantasma...</value>
+  </data>
+  <data name="Status_Removing_Ghost_Devices" xml:space="preserve">
+    <value>Quitando dispositivos fantasma...</value>
+  </data>
+  <data name="Message_No_Ghost_Devices" xml:space="preserve">
+    <value>No se encontraron dispositivos fantasma.</value>
+  </data>
+  <data name="Message_Confirm_Remove_Ghost_Devices" xml:space="preserve">
+    <value>¿Quiere quitar los dispositivos fantasma seleccionados ({0})? Esta acción no se puede deshacer.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Success" xml:space="preserve">
+    <value>Dispositivos fantasma que se han quitado: {0}.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Error" xml:space="preserve">
+    <value>Dispositivos fantasma que no se pudieron quitar: {0} de {1}.</value>
+  </data>
 </root>

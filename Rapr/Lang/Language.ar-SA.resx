@@ -584,4 +584,52 @@ https://github.com/lostindark/DriverStoreExplorer/blob/master/LICENSE</value>
   <data name="Theme_Dark" xml:space="preserve">
     <value>داكن</value>
   </data>
+  <data name="Menu_File_Remove_Ghost_Devices" xml:space="preserve">
+    <value>إزالة الأجهزة &amp;غير المتصلة...</value>
+  </data>
+  <data name="GhostDevices_Title" xml:space="preserve">
+    <value>إزالة الأجهزة غير المتصلة</value>
+  </data>
+  <data name="GhostDevices_Description" xml:space="preserve">
+    <value>هذه الأجهزة مثبّتة ولكنها غير متصلة. تؤدي إزالة جهاز إلى حذف السجل الخاص به، وسيعيد Windows تثبيته عند توصيله مجددًا. لا يتم تحديد الأجهزة التي أنشأتها البرامج (ROOT وSWD وHTREE وغيرها) تلقائيًا لأن بعضها ضروري حتى عندما يكون مخفيًا.</value>
+  </data>
+  <data name="GhostDevices_Column_Name" xml:space="preserve">
+    <value>الجهاز</value>
+  </data>
+  <data name="GhostDevices_Column_Class" xml:space="preserve">
+    <value>الفئة</value>
+  </data>
+  <data name="GhostDevices_Column_InstanceId" xml:space="preserve">
+    <value>معرّف المثيل</value>
+  </data>
+  <data name="GhostDevices_Column_LastUsed" xml:space="preserve">
+    <value>آخر استخدام</value>
+  </data>
+  <data name="GhostDevices_HideRecent" xml:space="preserve">
+    <value>إ&amp;خفاء الأجهزة المستخدمة مؤخرًا (عدد الأيام):</value>
+  </data>
+  <data name="GhostDevices_AllHidden" xml:space="preserve">
+    <value>استُخدمت جميع الأجهزة غير المتصلة مؤخرًا. أوقف عامل التصفية أعلاه لعرضها.</value>
+  </data>
+  <data name="GhostDevices_Remove" xml:space="preserve">
+    <value>إ&amp;زالة</value>
+  </data>
+  <data name="Status_Scanning_Ghost_Devices" xml:space="preserve">
+    <value>جارٍ البحث عن الأجهزة غير المتصلة...</value>
+  </data>
+  <data name="Status_Removing_Ghost_Devices" xml:space="preserve">
+    <value>جارٍ إزالة الأجهزة غير المتصلة...</value>
+  </data>
+  <data name="Message_No_Ghost_Devices" xml:space="preserve">
+    <value>لم يتم العثور على أجهزة غير متصلة.</value>
+  </data>
+  <data name="Message_Confirm_Remove_Ghost_Devices" xml:space="preserve">
+    <value>هل تريد إزالة الأجهزة غير المتصلة المحددة وعددها {0}؟ لا يمكن التراجع عن هذا الإجراء.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Success" xml:space="preserve">
+    <value>عدد الأجهزة غير المتصلة التي تمت إزالتها: {0}.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Error" xml:space="preserve">
+    <value>الأجهزة غير المتصلة التي تعذرت إزالتها: {0} من أصل {1}.</value>
+  </data>
 </root>

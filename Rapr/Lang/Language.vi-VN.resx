@@ -626,4 +626,52 @@ Tiếp tục chọn driver?</value>
   <data name="Theme_Dark" xml:space="preserve">
     <value>Tối</value>
   </data>
+  <data name="Menu_File_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Xoá thiết bị đã ngắt &amp;kết nối...</value>
+  </data>
+  <data name="GhostDevices_Title" xml:space="preserve">
+    <value>Xoá thiết bị đã ngắt kết nối</value>
+  </data>
+  <data name="GhostDevices_Description" xml:space="preserve">
+    <value>Các thiết bị này đã được cài đặt nhưng hiện không kết nối. Khi bạn xoá thiết bị, Windows sẽ xoá mục tương ứng trong danh sách thiết bị. Windows sẽ tự cài đặt lại thiết bị khi bạn kết nối lại. Các thiết bị do phần mềm tạo ra (ROOT, SWD, HTREE, v.v.) không được chọn theo mặc định vì một số thiết bị vẫn cần thiết ngay cả khi bị ẩn.</value>
+  </data>
+  <data name="GhostDevices_Column_Name" xml:space="preserve">
+    <value>Thiết bị</value>
+  </data>
+  <data name="GhostDevices_Column_Class" xml:space="preserve">
+    <value>Lớp</value>
+  </data>
+  <data name="GhostDevices_Column_InstanceId" xml:space="preserve">
+    <value>ID thực thể thiết bị</value>
+  </data>
+  <data name="GhostDevices_Column_LastUsed" xml:space="preserve">
+    <value>Lần dùng cuối</value>
+  </data>
+  <data name="GhostDevices_HideRecent" xml:space="preserve">
+    <value>&amp;Ẩn thiết bị đã dùng gần đây (số ngày):</value>
+  </data>
+  <data name="GhostDevices_AllHidden" xml:space="preserve">
+    <value>Tất cả thiết bị đã ngắt kết nối đều đã được dùng gần đây. Tắt bộ lọc phía trên để hiển thị các thiết bị này.</value>
+  </data>
+  <data name="GhostDevices_Remove" xml:space="preserve">
+    <value>&amp;Xoá</value>
+  </data>
+  <data name="Status_Scanning_Ghost_Devices" xml:space="preserve">
+    <value>Đang tìm thiết bị đã ngắt kết nối...</value>
+  </data>
+  <data name="Status_Removing_Ghost_Devices" xml:space="preserve">
+    <value>Đang xoá thiết bị đã ngắt kết nối...</value>
+  </data>
+  <data name="Message_No_Ghost_Devices" xml:space="preserve">
+    <value>Không tìm thấy thiết bị nào đã ngắt kết nối.</value>
+  </data>
+  <data name="Message_Confirm_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Xoá {0} thiết bị đã ngắt kết nối? Bạn không thể hoàn tác thao tác này.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Success" xml:space="preserve">
+    <value>Đã xoá {0} thiết bị đã ngắt kết nối.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Error" xml:space="preserve">
+    <value>Không thể xoá {0} trong số {1} thiết bị đã ngắt kết nối:</value>
+  </data>
 </root>

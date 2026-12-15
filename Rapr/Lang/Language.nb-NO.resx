@@ -621,4 +621,52 @@ Vil du fortsette å velge drivere?</value>
   <data name="Theme_Dark" xml:space="preserve">
     <value>Mørkt</value>
   </data>
+  <data name="Menu_File_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Fjern &amp;frakoblede enheter...</value>
+  </data>
+  <data name="GhostDevices_Title" xml:space="preserve">
+    <value>Fjern frakoblede enheter</value>
+  </data>
+  <data name="GhostDevices_Description" xml:space="preserve">
+    <value>Disse enhetene er installert, men er ikke tilkoblet. Når du fjerner en enhet, slettes oppføringen for den. Windows installerer enheten på nytt hvis du kobler den til igjen. Enheter opprettet av programvare (ROOT, SWD, HTREE osv.) er ikke valgt som standard fordi noen av dem trengs selv når de er skjult.</value>
+  </data>
+  <data name="GhostDevices_Column_Name" xml:space="preserve">
+    <value>Enhet</value>
+  </data>
+  <data name="GhostDevices_Column_Class" xml:space="preserve">
+    <value>Klasse</value>
+  </data>
+  <data name="GhostDevices_Column_InstanceId" xml:space="preserve">
+    <value>Forekomst-ID</value>
+  </data>
+  <data name="GhostDevices_Column_LastUsed" xml:space="preserve">
+    <value>Sist brukt</value>
+  </data>
+  <data name="GhostDevices_HideRecent" xml:space="preserve">
+    <value>&amp;Skjul nylig brukte enheter (antall dager):</value>
+  </data>
+  <data name="GhostDevices_AllHidden" xml:space="preserve">
+    <value>Alle frakoblede enheter har vært i bruk nylig. Slå av filteret ovenfor for å vise dem.</value>
+  </data>
+  <data name="GhostDevices_Remove" xml:space="preserve">
+    <value>&amp;Fjern</value>
+  </data>
+  <data name="Status_Scanning_Ghost_Devices" xml:space="preserve">
+    <value>Søker etter frakoblede enheter...</value>
+  </data>
+  <data name="Status_Removing_Ghost_Devices" xml:space="preserve">
+    <value>Fjerner frakoblede enheter...</value>
+  </data>
+  <data name="Message_No_Ghost_Devices" xml:space="preserve">
+    <value>Fant ingen frakoblede enheter.</value>
+  </data>
+  <data name="Message_Confirm_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Vil du fjerne de valgte frakoblede enhetene ({0})? Dette kan ikke angres.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Success" xml:space="preserve">
+    <value>Antall frakoblede enheter som ble fjernet: {0}.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Error" xml:space="preserve">
+    <value>Frakoblede enheter som ikke kunne fjernes: {0} av {1}.</value>
+  </data>
 </root>

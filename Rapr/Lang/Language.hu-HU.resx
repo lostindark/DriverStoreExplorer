@@ -621,4 +621,52 @@ Folytatja az illesztőprogramok kiválasztását?</value>
   <data name="Theme_Dark" xml:space="preserve">
     <value>Sötét</value>
   </data>
+  <data name="Menu_File_Remove_Ghost_Devices" xml:space="preserve">
+    <value>S&amp;zellemeszközök eltávolítása...</value>
+  </data>
+  <data name="GhostDevices_Title" xml:space="preserve">
+    <value>Szellemeszközök eltávolítása</value>
+  </data>
+  <data name="GhostDevices_Description" xml:space="preserve">
+    <value>Ezek az eszközök telepítve vannak, de nem csatlakoznak a számítógéphez. Az eltávolítás törli az eszköz bejegyzését. Ha később újra csatlakoztatja az eszközt, a Windows újratelepíti. A szoftveresen létrehozott eszközök (ROOT, SWD, HTREE stb.) alapértelmezés szerint nincsenek kijelölve, mert néhányukra rejtett állapotban is szükség van.</value>
+  </data>
+  <data name="GhostDevices_Column_Name" xml:space="preserve">
+    <value>Eszköz</value>
+  </data>
+  <data name="GhostDevices_Column_Class" xml:space="preserve">
+    <value>Osztály</value>
+  </data>
+  <data name="GhostDevices_Column_InstanceId" xml:space="preserve">
+    <value>Példányazonosító</value>
+  </data>
+  <data name="GhostDevices_Column_LastUsed" xml:space="preserve">
+    <value>Utolsó használat</value>
+  </data>
+  <data name="GhostDevices_HideRecent" xml:space="preserve">
+    <value>Nemrég használt eszközök el&amp;rejtése (napok száma):</value>
+  </data>
+  <data name="GhostDevices_AllHidden" xml:space="preserve">
+    <value>Az összes szellemeszköz használatban volt a közelmúltban. A megjelenítésükhöz kapcsolja ki a fenti szűrőt.</value>
+  </data>
+  <data name="GhostDevices_Remove" xml:space="preserve">
+    <value>&amp;Eltávolítás</value>
+  </data>
+  <data name="Status_Scanning_Ghost_Devices" xml:space="preserve">
+    <value>Szellemeszközök keresése...</value>
+  </data>
+  <data name="Status_Removing_Ghost_Devices" xml:space="preserve">
+    <value>Szellemeszközök eltávolítása...</value>
+  </data>
+  <data name="Message_No_Ghost_Devices" xml:space="preserve">
+    <value>Nem találhatók szellemeszközök.</value>
+  </data>
+  <data name="Message_Confirm_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Eltávolítja a kijelölt {0} szellemeszközt? Ez a művelet nem vonható vissza.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Success" xml:space="preserve">
+    <value>Eltávolított szellemeszközök száma: {0}.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Error" xml:space="preserve">
+    <value>Sikertelen eltávolítások száma: {0} (összesen: {1}).</value>
+  </data>
 </root>
