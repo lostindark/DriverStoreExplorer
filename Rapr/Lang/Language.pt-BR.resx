@@ -585,4 +585,52 @@ Continuar selecionando drivers?</value>
   <data name="Theme_Dark" xml:space="preserve">
     <value>Escuro</value>
   </data>
+  <data name="Menu_File_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Remover dispositivos &amp;ocultos...</value>
+  </data>
+  <data name="GhostDevices_Title" xml:space="preserve">
+    <value>Remover dispositivos ocultos</value>
+  </data>
+  <data name="GhostDevices_Description" xml:space="preserve">
+    <value>Esses dispositivos estão instalados, mas não estão conectados. Ao remover um deles, sua entrada será excluída; o Windows o instalará novamente se o dispositivo for conectado no futuro. Dispositivos criados por software (ROOT, SWD, HTREE etc.) não são selecionados por padrão, pois alguns deles são necessários mesmo quando estão ocultos.</value>
+  </data>
+  <data name="GhostDevices_Column_Name" xml:space="preserve">
+    <value>Dispositivo</value>
+  </data>
+  <data name="GhostDevices_Column_Class" xml:space="preserve">
+    <value>Classe</value>
+  </data>
+  <data name="GhostDevices_Column_InstanceId" xml:space="preserve">
+    <value>ID da instância</value>
+  </data>
+  <data name="GhostDevices_Column_LastUsed" xml:space="preserve">
+    <value>Último uso</value>
+  </data>
+  <data name="GhostDevices_HideRecent" xml:space="preserve">
+    <value>&amp;Ignorar dispositivos usados nos últimos (dias):</value>
+  </data>
+  <data name="GhostDevices_AllHidden" xml:space="preserve">
+    <value>Todos os dispositivos ocultos foram usados recentemente. Desative o filtro acima para exibi-los.</value>
+  </data>
+  <data name="GhostDevices_Remove" xml:space="preserve">
+    <value>&amp;Remover</value>
+  </data>
+  <data name="Status_Scanning_Ghost_Devices" xml:space="preserve">
+    <value>Verificando por dispositivos ocultos...</value>
+  </data>
+  <data name="Status_Removing_Ghost_Devices" xml:space="preserve">
+    <value>Removendo dispositivos ocultos...</value>
+  </data>
+  <data name="Message_No_Ghost_Devices" xml:space="preserve">
+    <value>Nenhum dispositivo oculto encontrado.</value>
+  </data>
+  <data name="Message_Confirm_Remove_Ghost_Devices" xml:space="preserve">
+    <value>Remover {0} dispositivo(s) oculto(s)? Isto não pode ser desfeito.</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Success" xml:space="preserve">
+    <value>{0} dispositivo(s) oculto(s) removido(s).</value>
+  </data>
+  <data name="Message_Remove_Ghost_Devices_Error" xml:space="preserve">
+    <value>Não foi possível remover {0} de {1} dispositivo(s) oculto(s):</value>
+  </data>
 </root>
