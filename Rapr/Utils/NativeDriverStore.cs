@@ -297,6 +297,7 @@ namespace Rapr.Utils
                     DriverExtensionId = GetObjectPropertyInfo<Guid>(driverStoreHandle, driverStoreFilename, DeviceHelper.DEVPKEY_DriverPackage_ExtensionId),
                     DriverInfName = Path.GetFileName(driverStoreFilename),
                     DriverPublishedName = pDriverPackageInfo.PublishedInfName,
+                    PackageArchitecture = pDriverPackageInfo.ProcessorArchitecture,
                     DriverPkgProvider = GetObjectPropertyInfo<string>(driverStoreHandle, driverStoreFilename, DeviceHelper.DEVPKEY_DriverPackage_ProviderName),
                     DriverSignerName = GetObjectPropertyInfo<string>(driverStoreHandle, driverStoreFilename, DeviceHelper.DEVPKEY_DriverPackage_SignerName),
                     DriverDate = GetObjectPropertyInfo<DateTime>(driverStoreHandle, driverStoreFilename, DeviceHelper.DEVPKEY_DriverPackage_DriverDate),
@@ -532,7 +533,12 @@ namespace Rapr.Utils
                     var ptr = this.OpenDriverStore();
                     try
                     {
-                        var processorArchitecture = GetProcessorArchitecture(ptr);
+                        // The INF's architecture-specific source directories belong to the package.
+                        var processorArchitecture = driverStoreEntry.PackageArchitecture;
+                        if (processorArchitecture == ProcessorArchitecture.PROCESSOR_ARCHITECTURE_UNKNOWN)
+                        {
+                            processorArchitecture = GetProcessorArchitecture(ptr);
+                        }
 
                         uint status = NativeMethods.DriverStoreCopy(
                             ptr,
